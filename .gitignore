@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+*.db
+*.db-*
+*.csv
+.env
+
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
